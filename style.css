@@ -1,0 +1,127 @@
+:root{
+    --main-text: #ffe81f;
+    --secundary-color: #030202;
+    --text: #1d377a;
+    --hover: #99c4f3;
+    --darker: #2a2d35;
+    --jedi: #00eaff;
+    --rebel: #ff8000;
+    --sith: #ff0000;
+    --other: #57555e;
+
+    --background-image: url('./assets/\ galaxia.jpg');
+
+    --card-shadow-jedi:  0 0 1.2rem var(--hover),
+    0 0 2.4rem var(--jedi),
+    0 0 3.6rem var(--secundary-color);
+    --card-shadow-rebel:  0 0 1.2rem var(--hover),
+    0 0 2.4rem var(--rebel),
+    0 0 3.6rem var(--secundary-color);
+    --card-shadow-sith:  0 0 1.2rem var(--hover),
+    0 0 2.4rem var(--sith),
+    0 0 3.6rem var(--secundary-color);
+    --card-shadow-other:  0 0 1.2rem var(--hover),
+    0 0 2.4rem var(--other),
+    0 0 3.6rem var(--secundary-color);
+    --font-family: 'Orbitron', sans-serif; 
+  }
+  
+body {
+    margin: 3rem;
+    font-family: var(--font-family);
+    background-image: var(--background-image);
+    color: var(--main-text);
+  }
+
+  p{
+    color:white;
+  }
+
+  .galery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 7rem;
+    padding: 1rem;
+  }
+  
+  .card {
+    background-color: var(--secundary-color);
+    padding: 1rem;
+    border-radius: 15px;
+    text-align: center;
+    align-content: center;
+  }
+
+.card img {
+  width: 200px;
+  height: 260px;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  transition: transform 0.5s ease, filter 0.5s ease;
+  filter: drop-shadow(0 0 10px var(--text));
+}
+
+.img-contain {
+  object-fit: contain;
+}
+
+.img-cover {
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  color: var(--main-text);
+  min-height: 50px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--darker);
+  padding: 5px;
+}
+
+.label {
+  font-size: 0.7rem;
+  color: var(--other);
+  letter-spacing: 1px;
+}
+
+.value {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.jedi {
+  border: 1px solid var(--jedi);
+  box-shadow: var(--card-shadow-jedi);
+}
+
+.sith {
+  border: 1px solid var(--sith);
+  box-shadow: var(--card-shadow-sith);
+}
+
+.rebel {
+  border: 1px solid var(--rebel);
+  box-shadow: var(--card-shadow-rebel);
+}
+
+.other {
+  border: 1px solid var(--other);
+  box-shadow: var(--card-shadow-other);
+}
